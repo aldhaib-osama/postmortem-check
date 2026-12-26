@@ -1,0 +1,33 @@
+{
+  "postmortems": [
+    {
+      "id": "PM-2026-11",
+      "incident_date": "2026-11-14",
+      "published": "2026-11-16",
+      "timeline": true,
+      "root_cause": "Deploy pipeline pushed a config that removed the health check path",
+      "actions": [
+        {"id": "A-1", "owner": "sara.ops", "due": "2026-11-30", "status": "done"},
+        {"id": "A-2", "owner": "platform-team", "due": "2027-01-15", "status": "in_progress"}
+      ]
+    },
+    {
+      "id": "PM-2026-12",
+      "incident_date": "2026-12-02",
+      "published": "2026-12-12",
+      "timeline": false,
+      "root_cause": "",
+      "actions": [
+        {"id": "A-3", "owner": "", "due": "2026-12-20", "status": "open"},
+        {"id": "A-4", "owner": "cloud-ops", "status": "open"}
+      ]
+    },
+    {
+      "id": "PM-2026-13",
+      "incident_date": "2026-12-18",
+      "timeline": true,
+      "root_cause": "Access key committed to a public repository",
+      "actions": []
+    }
+  ]
+}
